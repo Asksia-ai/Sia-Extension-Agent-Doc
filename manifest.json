@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "baseUrl": "https://raw.githubusercontent.com/Asksia-ai/Sia-Extension-Agent-Doc/v1.0.0/",
+  "sha256": {
+    "README.md": "d2a217e55ac7c3b1aec148455a4123a7df83290ee2b4dd55c0c08de21fbef5bf",
+    "asksia-skill.md": "78261bfd068ba0e2a23210cf7e02844395d75966cd095545a89ce3600b236b3f",
+    "asksia-mcp.md": "6a6e101708f9993879adceb0643406ddac75168d92cd546abc896824dadb52a3",
+    "asksia-agent-capabilities.md": "95c89a443c85383d4a189b08ade4310adda77c0a50f8b6a0443e5d96cc10bda3"
+  }
+}
